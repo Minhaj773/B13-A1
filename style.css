@@ -212,3 +212,42 @@ span{
     list-style: none;
     line-height: 30px; 
 }
+/* brain section ends here */
+
+/* early access section */
+#early-access-sec{
+    height: 506px;
+    padding: 2px 120px 120px 120px;
+    gap: 40px
+    
+}
+.early-access-container{
+    text-align: center;
+    padding: 80px 40px;
+    background-color: #f7f6f2;
+
+}
+.early-access-container h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+.early-access-container .description{
+    color: #627382;
+}
+.early-access-container button{
+    width: 251px;
+    height: 52px;
+    padding: 12px 16px;
+    background-color: #30b868;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600px;
+    cursor: pointer;
+    text-align: center;
+    gap: 12px;
+}
+.early-access-container .ending-msg{
+    color: #627382;
+}
