@@ -146,7 +146,11 @@ span{
     border: 2px solid red;
     background-color: #eaeef1;
     padding: 0px 120px;
-    text-align: center;   
+    text-align: center;  
+    align-items: center; 
+}
+#notes #cardcontainer{
+    justify-content: center;
 }
 
 .notehead{
@@ -157,26 +161,54 @@ span{
     
 }
 
-/* #cardcontainer{
+#cardcontainer{
     width: 1360px;
     height: auto;
     display: flex;
     gap: 24px;
-    justify-content: center;
-    align-items: center;
     margin: 44px 120px 0px 120px;
     border: 2px solid red;
-} */
+}
 
-/* .bg-c{
+.bg-c{
     background-color: #f95555;
     border-radius: 8px;
 }
 
 .card{
     width: 322px;
-    height: 300px;
-    text-align: center;
+    height: auto;
+    
     background-color: white;
     padding: 55px 24px;
-} */
+}
+/* notes section ends here */
+
+/* brain section starts here*/
+#brain-sec{
+    height: 840px;
+}
+.brain-container{
+    background-color: rgb(224, 252, 252);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 120px 120px;
+}
+.brain-container ul{
+    padding-left: opx;
+    margin-left: 0px;
+    text-align: left;
+    align-items : left;
+}
+.brain-container p{
+    color: #469165;
+}
+.brain-container .description{
+    color: #627382;
+}
+.brain-container .checklist{
+    list-style: none;
+    line-height: 30px; 
+}
