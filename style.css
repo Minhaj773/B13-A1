@@ -10,11 +10,10 @@
   font-style: normal;
 }
 
-/* navbar Starts here */
+/* nav starts */
 nav{
     width: 1600px;
     height: 92px;
-    background-color: bisque;
 }
 #navcontainer{
     display: flex;
@@ -42,9 +41,13 @@ nav{
     font-weight: 600px;
     cursor: pointer;
 }
-/* navbar ends here */
+#navbutton:hover{
+    transition: transform 0.3s ease-in-out;
+    transform: scale(1.10);
+}
+/* nav ends */
 
-/* hero section start here */
+/* hero starts */
 #herosection{
     max-width: 1600px;
     height: auto;
@@ -112,11 +115,15 @@ span{
     font-weight: 600px;
     cursor: pointer;
     text-align: center;
-    gap: 12px;
+}
+.hero-b-1:hover{
+    transition: transform 0.3s ease-in-out;
+    transform: scale(1.10);
 }
 .hero-b-1 img{
     display: inline-block;
     vertical-align: middle;
+    margin-left: 8px;
 }
 
 .hero-b-2{
@@ -130,77 +137,87 @@ span{
     font-size: 16px;
     font-weight: 600px;
     cursor: pointer;
-    
+       
 }
-.hero-b-2 img{
+.hero-b-2:hover{
+    transition: transform 0.3s ease-in-out;
+    transform: scale(1.10);
+}
+.hero-b-2 .fa-play{
     display: inline-block;
     vertical-align: middle;
+    margin-right: 10px;
 }
-/* hero section ends here*/
+/* hero ends*/
 
-/* Notes section Starts here */
+/* Notes starts */
 
 #notes{
     max-width: 1600px;
     height: 500px;
-    border: 2px solid red;
-    background-color: #eaeef1;
-    padding: 0px 120px;
+    background-color: #f1f2f3;
+    padding: 0px 50px ;
     text-align: center;  
-    align-items: center; 
-}
-#notes #cardcontainer{
-    justify-content: center;
-}
-
+} 
 .notehead{
     width: 1360px;
-    height: 153px;
-    border: 2px solid blue;
-    position: relative;
-    
+    height: auto;
+    padding: 50px 50px 0px 50px;   
 }
-
 #cardcontainer{
     width: 1360px;
     height: auto;
     display: flex;
+    justify-content:space-around;
     gap: 24px;
-    margin: 44px 120px 0px 120px;
-    border: 2px solid red;
+    margin: 44px 60px 0px 60px;
 }
-
 .bg-c{
-    background-color: #f95555;
-    border-radius: 8px;
+    width: 60px;
+    height: 60px;
+    background-color: #f94747;
+    border-radius: 50%;       
+    display: inline-flex;  
+    align-items: center;
+    justify-content: center;
+    font-size: 16px; 
+}
+.card-des{
+    color: #677382;
 }
 
 .card{
     width: 322px;
     height: auto;
-    
+    border-radius: 8px;
     background-color: white;
     padding: 55px 24px;
 }
-/* notes section ends here */
+/* notes ends */
 
-/* brain section starts here*/
+/* brain starts */
 #brain-sec{
     height: auto;
 }
 .brain-container{
-    background-color: rgb(224, 252, 252);
+    background-color: white;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 60px;
     padding: 120px 120px;
 }
-.brain-container ul{
-    padding-left: opx;
-    margin-left: 0px;
-    text-align: left;
-    align-items : left;
+.brai-text{
+    text-align:left ;
+}
+.brain-container .checklist {
+    padding-left: 0; 
+    margin-left: 0;  
+}
+.checkitem{
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 8px;
 }
 .brain-container p{
     color: #469165;
@@ -208,13 +225,13 @@ span{
 .brain-container .description{
     color: #627382;
 }
-.brain-container .checklist{
-    list-style: none;
-    line-height: 30px; 
+.brain-container .checklist li{
+    margin-bottom: 10px;  
+    list-style: none; 
 }
-/* brain section ends here */
+/* brain ends */
 
-/* early access section */
+/* early access starts */
 #early-access-sec{
     height: auto;
     padding: 2px 120px 120px 120px;
@@ -246,27 +263,37 @@ span{
     font-weight: 600px;
     cursor: pointer;
     text-align: center;
-    gap: 12px;
+}
+.early-access-container button img{
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+.early-access-container button:hover{
+    transition: transform 0.3s ease-in-out;
+    transform: scale(1.10);
 }
 .early-access-container .ending-msg{
     color: #627382;
 }
-/* early access ends here */
+/* early access ends */
 
+/* footer starts */
 #footer-container{
     height: auto;
-    background-color: gray;
+    background-color: #001931;
     text-align: center;
     padding: 120px 120px 30px 120px;
 }
 .upper-footer{
-    border: 2px solid red;
+    color: white;
     display: flex;
     justify-content: space-between;
     margin-bottom: 100px;
 }
 .lower-footer{
-    border: 2px solid red;
+    color: white;
+    
 }
 .bg-icon{
     width: 20px;
@@ -278,4 +305,4 @@ span{
     justify-content: center;
     font-size: 18px;          
 }
-}
+/* footer ends */
