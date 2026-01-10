@@ -1,0 +1,182 @@
+/* Universal css */
+*{
+    margin: 0px;
+    max-width: 1600px;
+}  
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+/* navbar Starts here */
+nav{
+    width: 1600px;
+    height: 92px;
+    background-color: bisque;
+}
+#navcontainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 120px;
+}
+.navul{
+    width: 367px;
+    height: 24px;
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+#navbutton{
+    width: 164px;
+    height:44px;
+    padding: 12px 16px;
+    background-color: #30b868;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600px;
+    cursor: pointer;
+}
+/* navbar ends here */
+
+/* hero section start here */
+#herosection{
+    max-width: 1600px;
+    height: auto;
+    background-image: url(assets/hero-bg.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    justify-content: center;
+    align-items: center;
+    padding: 115px 120px 180px 120px;
+}
+
+#herocontainer{
+    width: 1360px;
+    height: 380px;
+    text-align: center;
+    align-items: center;
+}
+
+.earacc{
+    width: 229px;
+    color:#30b868;
+    background-color: white;
+    border: none;
+    border-radius: 1000px;
+    padding: 8px 12px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+.hero-p{
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    line-height: 2;
+}
+
+.sec-h1{
+    color: white;
+    font-size: 72px;
+    padding: 16px 0px;
+}
+span{
+    color: #30b868;
+    font-size: 72px;
+}
+
+.hero-bt-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+}
+.hero-b-1{
+    width: 251px;
+    height: 52px;
+    padding: 12px 16px;
+    background-color: #30b868;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600px;
+    cursor: pointer;
+    text-align: center;
+    gap: 12px;
+}
+.hero-b-1 img{
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.hero-b-2{
+    width: 198px;
+    height: 52px;
+    padding: 12px 16px;
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid white;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600px;
+    cursor: pointer;
+    
+}
+.hero-b-2 img{
+    display: inline-block;
+    vertical-align: middle;
+}
+/* hero section ends here*/
+
+/* Notes section Starts here */
+
+#notes{
+    max-width: 1600px;
+    height: 500px;
+    border: 2px solid red;
+    background-color: #eaeef1;
+    padding: 0px 120px;
+    text-align: center;   
+}
+
+.notehead{
+    width: 1360px;
+    height: 153px;
+    border: 2px solid blue;
+    position: relative;
+    
+}
+
+/* #cardcontainer{
+    width: 1360px;
+    height: auto;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+    margin: 44px 120px 0px 120px;
+    border: 2px solid red;
+} */
+
+/* .bg-c{
+    background-color: #f95555;
+    border-radius: 8px;
+}
+
+.card{
+    width: 322px;
+    height: 300px;
+    text-align: center;
+    background-color: white;
+    padding: 55px 24px;
+} */
