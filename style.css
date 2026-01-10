@@ -186,7 +186,7 @@ span{
 
 /* brain section starts here*/
 #brain-sec{
-    height: 840px;
+    height: auto;
 }
 .brain-container{
     background-color: rgb(224, 252, 252);
@@ -216,7 +216,7 @@ span{
 
 /* early access section */
 #early-access-sec{
-    height: 506px;
+    height: auto;
     padding: 2px 120px 120px 120px;
     gap: 40px
     
@@ -250,4 +250,32 @@ span{
 }
 .early-access-container .ending-msg{
     color: #627382;
+}
+/* early access ends here */
+
+#footer-container{
+    height: auto;
+    background-color: gray;
+    text-align: center;
+    padding: 120px 120px 30px 120px;
+}
+.upper-footer{
+    border: 2px solid red;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+.lower-footer{
+    border: 2px solid red;
+}
+.bg-icon{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;       
+    display: inline-flex;  
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;          
+}
 }
